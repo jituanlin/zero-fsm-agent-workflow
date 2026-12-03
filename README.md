@@ -132,6 +132,7 @@ The auditor deterministically catches:
 
 ## Further Reading & Prior Art
 
+- **Architectural Essay**: *[Event-Driven Coding Agents: From Finite State Machines to Runtime Semantic Reconciliation](https://jituanlin.github.io/blog/zero-fsm-agent-workflow/)* — Full three-generation architecture evolution, production telemetry, and failure recovery walkthrough behind this skill.
 - Birgitta Böckeler, *[Harness engineering for coding agent users](https://martinfowler.com/articles/harness-engineering.html)*, martinfowler.com, 2026 — Computational vs. Inferential controls and Guides vs. Sensors.
 - Stripe Engineering, *[Minions: Stripe's one-shot, end-to-end coding agents](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents)* — Deterministic context pre-hydration for unattended coding agents.
 - Kiran Prakash, *[Long-horizon agents and durable execution](https://martinfowler.com/articles/durable-execution-agents.html)*, martinfowler.com, 2026 — Durable execution trade-offs in long-running workflows.

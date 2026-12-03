@@ -91,6 +91,13 @@ node --test examples/minimal-control-plane/runner-guard/guard-hook.test.mjs
 
 ---
 
+## 延伸阅读与设计长文
+
+- **架构复盘长文**：[《事件驱动型 Coding Agent 的架构权衡：从有限状态机到运行时语义调和》](https://jituanlin.github.io/blog/zero-fsm-agent-workflow/)（详解三次架构迭代遥测账本与中断自愈链路；中文专栏首发于微信公众号「**波登**」·《AI 研发工程化实战》合集）
+- **更多工程文章**：[jituanlin.github.io](https://jituanlin.github.io)
+
+---
+
 ## 开源许可
 
 基于 [MIT License](LICENSE) 开源发布。
