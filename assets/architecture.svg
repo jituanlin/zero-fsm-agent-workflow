@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 490" width="880" height="490" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect width="880" height="490" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="36" y="40" font-size="16" font-weight="600" fill="#1d1d1f" letter-spacing="-0.2">Zero-FSM Event-Driven Agent Architecture</text>
+  <text x="36" y="60" font-size="12.5" fill="#6e6e73">Computational controls at the perimeter · Single-hop semantic reconciliation at the core</text>
+
+  <!-- External Sources Band -->
+  <rect x="36" y="78" width="808" height="46" rx="10" fill="#f5f6f8" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="54" y="105" font-size="12" font-weight="600" fill="#424245">EXTERNAL SIGNALS</text>
+  <text x="206" y="105" font-size="12" fill="#6e6e73">Issues &amp; Discussions  ·  Pull Request Reviews &amp; CI  ·  Deploy / Preview Pipelines  ·  Local Git Worktrees</text>
+
+  <!-- Arrow 1 -->
+  <line x1="440" y1="124" x2="440" y2="144" stroke="#86868b" stroke-width="1.5"/>
+  <polygon points="440,150 435,142 445,142" fill="#86868b"/>
+
+  <!-- Layer 1: Computational Narrow Gate -->
+  <rect x="36" y="152" width="808" height="72" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+  <rect x="36" y="152" width="6" height="72" rx="3" fill="#0071e3"/>
+  <text x="58" y="176" font-size="13.5" font-weight="600" fill="#1d1d1f">01  Computational Narrow Gate (0 LLM Tokens)</text>
+  <text x="826" y="176" text-anchor="end" font-size="10.5" font-weight="600" fill="#0071e3">COMPUTATIONAL · FEED-FORWARD</text>
+  <text x="58" y="197" font-size="12" fill="#424245">Strict allowlist: unreplied @maintainer mentions, active PR hard blockers, explicit Watch deltas, or manual dispatch.</text>
+  <text x="58" y="214" font-size="11.5" fill="#6e6e73">Drops bot chatter, "+1 / thanks" acks, pure "Approved / LGTM" threads, and maintainer-already-replied batches.</text>
+
+  <!-- Arrow 2 -->
+  <line x1="440" y1="224" x2="440" y2="244" stroke="#86868b" stroke-width="1.5"/>
+  <polygon points="440,250 435,242 445,242" fill="#86868b"/>
+  <text x="452" y="241" font-size="11" fill="#0071e3" font-weight="500">High-certainty delta slice (Pre-hydration) + non-blocking OS file lock</text>
+
+  <!-- Layer 2 & 3: Single-Hop Actor + Situational Ledger -->
+  <rect x="36" y="252" width="504" height="114" rx="10" fill="#f5f6f8" stroke="#d1d5db" stroke-width="1.2"/>
+  <text x="54" y="276" font-size="13.5" font-weight="600" fill="#1d1d1f">02  Single-Hop Headless Actor</text>
+  <text x="524" y="276" text-anchor="end" font-size="10.5" font-weight="600" fill="#6e6e73">INFERENTIAL · JIT</text>
+  <text x="54" y="298" font-size="12" fill="#424245">• Concise intent SKILL.md (&lt;160 lines), no Pure-Reducer hop</text>
+  <text x="54" y="317" font-size="12" fill="#424245">• Reconciles against live Git branches, PR diffs &amp; CI ground truth</text>
+  <text x="54" y="336" font-size="12" fill="#424245">• Invokes idempotent atomic CLIs (--action-id) &amp; streams NDJSON</text>
+  <text x="54" y="355" font-size="11.5" fill="#6e6e73">Claude Code (claude -p) · Cursor (agent -p) · Codex (codex exec)</text>
+
+  <!-- Ledger Box -->
+  <rect x="558" y="252" width="286" height="114" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+  <text x="576" y="276" font-size="13.5" font-weight="600" fill="#1d1d1f">03  Append-Only Ledger</text>
+  <text x="576" y="298" font-size="12" fill="#424245">• ledger/actions.jsonl (no domain FSM)</text>
+  <text x="576" y="317" font-size="12" fill="#424245">• Freeform `note` + stickyRefs fold</text>
+  <text x="576" y="336" font-size="12" fill="#424245">• Timeout writes `deferred` -&gt; next wake</text>
+  <text x="576" y="355" font-size="12" fill="#424245">  verifies live Git/PR state to self-heal</text>
+
+  <!-- Bidirectional link between Actor and Ledger -->
+  <line x1="540" y1="309" x2="558" y2="309" stroke="#86868b" stroke-width="1.5"/>
+
+  <!-- Arrow 3 -->
+  <line x1="440" y1="366" x2="440" y2="386" stroke="#86868b" stroke-width="1.5"/>
+  <polygon points="440,392 435,384 445,384" fill="#86868b"/>
+
+  <!-- Layer 4: Fail-Closed Sensors + Stateless Triage Queue -->
+  <rect x="36" y="394" width="808" height="72" rx="10" fill="#ffffff" stroke="#d1d5db" stroke-width="1.2"/>
+  <rect x="36" y="394" width="6" height="72" rx="3" fill="#1d1d1f"/>
+  <text x="58" y="418" font-size="13.5" font-weight="600" fill="#1d1d1f">04  Fail-Closed Guardrail Hooks + Stateless Human Triage Queue</text>
+  <text x="826" y="418" text-anchor="end" font-size="10.5" font-weight="600" fill="#1d1d1f">COMPUTATIONAL · FEEDBACK</text>
+  <text x="58" y="439" font-size="12" fill="#424245">Native PreToolUse / hooks.json (exit code 2) physically blocks force-push, protected-branch push, auto-merge, and raw posting.</text>
+  <text x="58" y="456" font-size="11.5" fill="#6e6e73">Breaks the Prompt-Injection Lethal Trifecta: agent prepares verified branches &amp; reply drafts; human confirms external publication.</text>
+</svg>

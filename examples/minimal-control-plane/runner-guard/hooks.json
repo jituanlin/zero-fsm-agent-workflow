@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeShellExecution": [
+      { "command": "node ./runner-guard/guard-hook.mjs", "timeout": 5, "failClosed": true }
+    ],
+    "beforeMCPExecution": [
+      { "command": "node ./runner-guard/guard-hook.mjs", "timeout": 5, "failClosed": true }
+    ],
+    "preToolUse": [
+      {
+        "command": "node ./runner-guard/guard-hook.mjs",
+        "matcher": "Write|StrReplace|Edit|Delete|MultiEdit|Shell|MCP:",
+        "timeout": 5,
+        "failClosed": true
+      }
+    ]
+  }
+}
